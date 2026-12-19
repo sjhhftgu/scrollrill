@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScrollRill · прокрутка</title>
+<link rel="stylesheet" href="scroll-lab.css">
+<script defer src="cinemaflow-timeline.js"></script>
+<script defer src="cinemaflow-segments.js"></script>
+<script defer src="neutral-segments/manifest.js"></script>
+<script defer src="cinemaflow-portable-player.js"></script>
+<script defer src="cinemaflow-hq-player.js"></script>
+<script defer src="cinemaflow-scroll.js"></script>
+<script defer src="scroll-lab.js"></script>
+</head>
+<body>
+<main>
+ <header><h1>ScrollRill</h1><p>Прокрути вниз и обратно. Кадр следует за страницей.</p><p><a href="#after">Пропустить анимацию</a> · <a href="hq-lab.html">Тест с ползунком</a></p></header>
+ <section class="timeline" id="timeline" aria-label="Пример анимации от прокрутки">
+  <div class="sticky" id="sticky">
+   <canvas width="160" height="90" id="animation" aria-label="Демонстрация движущейся фигуры">Пример движущейся фигуры.</canvas>
+   <p id="mode" role="status">Загрузка…</p>
+  </div>
+ </section>
+ <footer id="after"><h2>Конец примера</h2><a href="#timeline">К анимации</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "tracks": {
+    "neutral": {
+      "poses": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31,
+        34,
+        37,
+        40,
+        43,
+        46
+      ],
+      "files": [
+        "neutral-fixtures/frame-001.png",
+        "neutral-fixtures/frame-004.png",
+        "neutral-fixtures/frame-007.png",
+        "neutral-fixtures/frame-010.png",
+        "neutral-fixtures/frame-013.png",
+        "neutral-fixtures/frame-016.png",
+        "neutral-fixtures/frame-019.png",
+        "neutral-fixtures/frame-022.png",
+        "neutral-fixtures/frame-025.png",
+        "neutral-fixtures/frame-028.png",
+        "neutral-fixtures/frame-031.png",
+        "neutral-fixtures/frame-034.png",
+        "neutral-fixtures/frame-037.png",
+        "neutral-fixtures/frame-040.png",
+        "neutral-fixtures/frame-043.png",
+        "neutral-fixtures/frame-046.png"
+      ],
+      "order": [
+        0,
+        15,
+        7,
+        4,
+        11,
+        2,
+        9,
+        13,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "segmentSizes": [
+        8,
+        8
+      ]
+    }
+  }
+}
